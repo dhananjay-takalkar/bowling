@@ -76,6 +76,7 @@ describe('Bowling Score Calculator', () => {
 
     describe('Input validation', () => {
         test('should throw error for wrong number of frames', () => {
+            const frames = [];
             expect(() => calculateScore(frames)).toThrow('Game must have exactly 10 frames');
         });
 
